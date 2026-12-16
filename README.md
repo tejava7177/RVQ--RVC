@@ -17,9 +17,9 @@ Suno에서 받은 WAV에는 내부 토큰이 없다. 여기서 `RVQ → RVC`는 
 
 ## 데이터와 작업 위치
 
-| 용도 | 절대 경로 |
+| 용도 | 경로 |
 |---|---|
-| Git 저장소, 실험 코드, 설정, 테스트 | `/Users/simjuheun/Developer/RVQ--RVC` |
+| Git 저장소, 실험 코드, 설정, 테스트 | `~/Developer/RVQ--RVC` (컴퓨터마다 홈 폴더가 다르므로 `~` 기준) |
 | 원본 스템과 학습·평가 데이터의 출처 | `/Volumes/Extreme SSD/Suno Stems` |
 | 모든 실험의 중간 파일, 최종 음원, 분석 결과 | `/Volumes/Extreme SSD/Suno Stems/RVC_Test` |
 
